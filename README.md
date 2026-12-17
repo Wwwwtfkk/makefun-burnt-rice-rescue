@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/Wwwwtfkk/makefun-burnt-rice-rescue/rank.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/leaderboard)
 [![reward](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/Wwwwtfkk/makefun-burnt-rice-rescue/reward.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 
-A small Python program that writes its entry text to `/output/entry.txt`.
+Three steps for saving the pale top layer of a scorched pot of rice.
+Rest first, lift gently, then let steam carry the smoke away.
+The steps are written to `/output/entry.txt` and printed on each run.
+Never scrape the bottom: the dark grains stay exactly where they are.
 
 ## Run it
 
